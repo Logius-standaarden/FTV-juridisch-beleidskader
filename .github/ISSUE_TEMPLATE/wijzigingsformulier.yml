@@ -1,7 +1,7 @@
 name: Wijzigingsformulier
 description: Stel een (inhoudelijke) wijziging voor op de standaard. Voor een tekstueele wijziging op de documentatie bestaat een ander formulier.
 title: "RFC ..."
-labels: ["Standaard: Logboek_dataverwerkingen", "Type: wijziging"]
+labels: ["Standaard: ftv_juridisch_beleidskader", "Type: wijziging"]
 body:
   - type: textarea
     id: omschrijving
