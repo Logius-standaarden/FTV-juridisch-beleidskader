@@ -3,48 +3,23 @@ import { loadRespecWithConfiguration } from "https://logius-standaarden.github.i
 loadRespecWithConfiguration({
   specStatus: "DEF",
   specType: "PR",
-  pubDomain: "logboek",
+  pubDomain: "ftv",
   shortName: "juridisch",
-  publishDate: "2026-04-09",
+  publishDate: "2026-12-21",
   publishVersion: "1.0.0",
   prevVersion: [],
 
-  edDraftURI: "https://logius-standaarden.github.io/logboek-dataverwerkingen-juridisch-beleidskader/",
+  edDraftURI: "https://logius-standaarden.github.io/ftv-juridisch-beleidskader/",
 
   editors:
     [
       {
-        name: "Vedran Bilanovic",
-        company: "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
-        companyURL: "https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties",
-      },
-      {
-        name: "Eelco Hotting",
-        company: "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
-        companyURL: "https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties",
-      },
-      {
-        name: "Jeroen Mulder",
-        company: "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
-        companyURL: "https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties",
-      },
-      {
-        name: "Pieter Teekens",
-        company: "Ministerie van Binnelandse Zaken en Koninkrijksrelaties",
-        companyURL: "https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties",
-      },
-      {
-        name: "Nil Barua",
+        name: "Stas Mironov",
         company: "Logius",
         companyURL: "https://logius.nl",
       },
       {
-        name: "Martin van der Plas",
-        company: "Logius",
-        companyURL: "https://logius.nl",
-      },
-      {
-        name: "Tim van der Lippe",
+        name: "Bauke Rietveld",
         company: "Logius",
         companyURL: "https://logius.nl",
       }
@@ -62,5 +37,5 @@ loadRespecWithConfiguration({
         companyURL: "https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties",
       }
     ],
-  github: "https://github.com/Logius-standaarden/logboek-dataverwerkingen-juridisch-beleidskader",
+  github: "https://github.com/Logius-standaarden/ftv-juridisch-beleidskader",
 });
