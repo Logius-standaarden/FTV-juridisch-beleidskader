@@ -1,7 +1,7 @@
 name: Aanpassing op documentatie
 description: Stel een (tekstueele) wijziging voor in de documentatie van de standaard
 title: "RFC ..."
-labels: ["Logboek_dataverwerkingen", "documentatie"]
+labels: ["FTV_juridisch_beleidskader", "documentatie"]
 body:
   - type: checkboxes
     id: standaard
