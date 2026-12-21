@@ -27,7 +27,7 @@ Het vastleggen van toegangsbeslissingen is nodig om achteraf verantwoording over
 
 ### Raadpleegbaarheid toegangsbeleid
 
-Het derde onderdeel is het vastleggen van de regels voor toegangsverlening in een raadpleegbaar overzicht. Toegangsbeslissingen worden genomen op grond van wettelijke kaders. Daaruit volgt wie in welke rol binnen een organisatie, voor welk doel en op welk moment gegevens mag vragen, en maakt dat voor een andere organisatie( bijvoorbeeld een organisatie die gegevens levert) inzichtelijk. Het is van belang dat deze regels vastgelegd en toegankelijk zijn, om transparantie en verantwoording te ondersteunen. De standaard die hiervoor wordt ontwikkeld is ODRL-AP-NL, de taal voor het register toegangsbeleid. 
+Het derde onderdeel is het vastleggen van de regels voor toegangsverlening in een raadpleegbaar overzicht. Toegangsbeslissingen worden genomen op grond van wettelijke kaders. Daaruit volgt wie in welke rol binnen een organisatie, voor welk doel en op welk moment gegevens mag vragen, en maakt dat voor een andere organisatie( bijvoorbeeld een organisatie die gegevens levert) inzichtelijk. Het is van belang dat deze regels vastgelegd en toegankelijk zijn, om transparantie en verantwoording te ondersteunen. De standaard die hiervoor wordt ontwikkeld is ODRL-AP-NL, de taal voor het register toegangsbeleid.
 
 <p class="note">ODRL-AP-NL is nog in ontwikkeling.
 
