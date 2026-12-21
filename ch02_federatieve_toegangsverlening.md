@@ -17,16 +17,18 @@ Om verantwoorde geautomatiseerde gegevensdeling mogelijk te maken streeft FTV st
 
 ### Standaardisatie van toegangsverzoek en -antwoord
 
-Allereerst zijn afspraken over, en op basis daarvan formalisering van het toegangsverzoek en het antwoord, en de doorvertaling daarvan in de standaarden nodig. Vervolgens is een standaard nodig om dit in de (technische) systemen te realiseren. De technische standaard die hiervoor wordt ingezet en op maat wordt gemaakt is NLGov AuthZEN.
+Allereerst zijn afspraken over, en op basis daarvan formalisering van het toegangsverzoek en het antwoord, en de doorvertaling daarvan in de standaarden nodig. Vervolgens is een standaard nodig om dit in de (technische) systemen te realiseren. De technische standaard die hiervoor wordt ingezet en op maat wordt gemaakt is [NLGov AuthZEN](https://logius-standaarden.github.io/authzen-nlgov/).
 
 
 ### Standaardisatie van toegangsbeslissingen
 
-Het vastleggen van toegangsbeslissingen is nodig om achteraf verantwoording over genomen beslissingen te kunnen afleggen. De standaard moet aangeven welke gegevens over toegangsbeslissingen moeten en mogen worden vastgelegd. De standaard die hiervoor is ontwikkeld is het Authorisation Decision Log.
+Het vastleggen van toegangsbeslissingen is nodig om achteraf verantwoording over genomen beslissingen te kunnen afleggen. De standaard moet aangeven welke gegevens over toegangsbeslissingen moeten en mogen worden vastgelegd. De standaard die hiervoor is ontwikkeld is het [Authorisation Decision Log](https://logius-standaarden.github.io/authorization-decision-log/).
 
 
 ### Raadpleegbaarheid toegangsbeleid
 
-Het derde onderdeel is het vastleggen van de regels voor toegangsverlening in een raadpleegbaar overzicht. Toegangsbeslissingen worden genomen op grond van wettelijke kaders. Daaruit volgt wie in welke rol binnen een organisatie, voor welk doel en op welk moment gegevens mag vragen, en maakt dat voor een andere organisatie( bijvoorbeeld een organisatie die gegevens levert) inzichtelijk. Het is van belang dat deze regels vastgelegd en toegankelijk zijn, om transparantie en verantwoording te ondersteunen. De standaard die hiervoor wordt ontwikkeld is ODRL-AP-NL, de taal voor het register toegangsbeleid.
+Het derde onderdeel is het vastleggen van de regels voor toegangsverlening in een raadpleegbaar overzicht. Toegangsbeslissingen worden genomen op grond van wettelijke kaders. Daaruit volgt wie in welke rol binnen een organisatie, voor welk doel en op welk moment gegevens mag vragen, en maakt dat voor een andere organisatie( bijvoorbeeld een organisatie die gegevens levert) inzichtelijk. Het is van belang dat deze regels vastgelegd en toegankelijk zijn, om transparantie en verantwoording te ondersteunen. De standaard die hiervoor wordt ontwikkeld is ODRL-AP-NL, de taal voor het register toegangsbeleid. 
 
-Dit document schetst het beleidsjuridisch kader dat ten grondslag ligt aan ontwikkeling van de FTV-standaarden. De FTV-standaarden zijn essentieel voor het inrichten van gegevensdelingen in zijn algemeenheid. Het (her)gebruik van gegevensbronnen in het Federatief Datastelsel, maar ook in andere data spaces in de context van de Digital Governance Act en in het algemeen voor verantwoorde overheidsbrede gegevensdeling, maken daar onderdeel van uit.
+<p class="note">ODRL-AP-NL is nog in ontwikkeling.
+
+Dit document schetst het beleidsjuridisch kader dat ten grondslag ligt aan ontwikkeling van de FTV-standaarden. De FTV-standaarden zijn essentieel voor het inrichten van gegevensdelingen in zijn algemeenheid. Het (her)gebruik van gegevensbronnen in het [Federatief Datastelsel](https://federatief.datastelsel.nl/), maar ook in andere data spaces in de context van de [Digital Governance Act](https://digital-strategy.ec.europa.eu/en/policies/data-governance-act) en in het algemeen voor verantwoorde overheidsbrede gegevensdeling, maken daar onderdeel van uit.
